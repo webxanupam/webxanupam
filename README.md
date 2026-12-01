@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:06b6d4&height=220&section=header&text=Hi%2C%20I'm%20Anup%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=WebXAnupam%20%7C%20Developer%20%E2%80%A2%20Blogger%20%E2%80%A2%20Creator&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:06b6d4&height=220&section=header&text=Hi%2C%20I'm%20Anupam%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=WebXAnupam%20%7C%20Developer%20%E2%80%A2%20Blogger%20%E2%80%A2%20Creator&descAlignY=58&descSize=18" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Building+AI+tools+with+Node.js+%F0%9F%A4%96;Designing+premium+Blogger+themes+%F0%9F%8E%A8;Sharing+web+dev+tutorials+on+YouTube+%F0%9F%8E%A5;Turning+ideas+into+code+%F0%9F%9A%80" alt="Typing SVG" />
